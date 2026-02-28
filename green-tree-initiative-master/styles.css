@@ -1,0 +1,1114 @@
+*{
+    margin:0px;
+    padding: 0px;
+    box-sizing: border-box;
+}
+@font-face {
+  font-family: "Flood Std";
+  src: url("./Flood\ Std\ Regular.otf") format("opentype");
+  font-weight: normal;
+  font-style: normal;
+}
+a{
+    all:unset
+}
+body{
+    font-family:Helvetica;
+    color: #354463;
+    /* margin-top: 100px; */
+}
+.navbar{
+    margin: 2rem;
+    display: flex;
+    flex-direction: column;
+
+}
+.navbar-title{
+    font-size: 1.25rem;
+    width: 9rem;
+    font-weight: bold;
+}
+
+.navbar-top{
+    display: flex;
+    justify-content: space-between;
+    align-items: center
+
+}
+.navbar-menu{
+    display: flex;
+    flex-direction: column;
+    font-size: 0.875rem;
+    opacity: 0.8;
+    gap:0.8rem;
+}
+.donate-btn{
+    margin-top: 2rem;
+    font-size: 1.125rem;
+    font-weight: bold;
+    text-align: center;
+    background: #C1F7D5 0% 0% no-repeat padding-box;
+    padding: 0.68rem;
+    border-radius: 2rem;
+
+}
+
+/* assets/home/annie-spratt-135307-unsplash@3x.png */
+
+/* home page1 */
+.home-page-1{
+    width: 100%;
+    min-height: 70vh;
+    background: url('./mobileImages/annie-spratt-135307-unsplash.png') no-repeat center center;
+    background-size: cover;
+    background-position: 65% 20%;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    align-items: center;
+    background-size: cover;
+    background-color:#354463;
+    /* object-fit: cover; */
+
+    /* opacity: ; */
+    /* background-position: 0px 0px; */
+}
+.climateChangeFont{
+    margin: 2rem;
+    text-align: left;
+    font: normal normal normal 44px/46px Flood Std;
+    letter-spacing: 0px;
+    color: #FFFFFF;
+    opacity: 1;
+
+
+}
+.theIssueDiv{
+    display: flex;
+    justify-content: center;
+    flex-direction: column;
+    background-color: #FFFFFF;
+    width: 312px;
+    height: 240px;
+    align-items: center;
+    margin-bottom: 2rem;
+    position: relative;
+}
+.theIssue{
+    color: #FFFFFF;
+    background-color: #354463;
+    position:absolute;
+    top:-18px;
+    width: 160px;
+    height: 40px;
+    display: flex;
+    justify-content: center;
+    align-items: center; 
+}
+.theIssueDiv div:nth-child(2){
+    text-align: center;
+font: normal normal bold 22px/28px Helvetica;
+letter-spacing: 0px;
+color: #354463;
+opacity: 1;
+}
+.theIssueDiv div:nth-child(3){
+    text-align: center;
+    font-size: 0.8rem;
+    text-decoration:underline;
+    padding: 2rem 0rem;
+    width: 14rem;
+}
+
+
+/* home page 2 */
+.homePage2{
+    height: 21rem;
+    background-color: #C1F7D5;
+    position:relative;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+}
+.textIn2 div:nth-child(1){
+    font-size: 1.2rem;
+    font-weight: bold;
+}
+.textIn2 div:nth-child(2){
+    opacity: 0.7;
+    margin-top: 10px;
+    min-width: 145px;
+}
+.gridDivText2{
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap:1.5rem;
+    margin: 1.4rem;
+    /* margin: 1rem; */
+}
+.takeAction{
+    color: #FFFFFF;
+    background-color: #354463;
+    position:absolute;
+    top:-18px;
+    width: 160px;
+    height: 40px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+
+/* home paeg  section3 */
+
+
+.homePage3{
+    display: flex;
+    flex-direction: column;
+    background-color: #354463;
+    justify-content: center;
+    align-items: center;
+    padding: 2rem 0rem;
+
+}
+.wwdCard{
+    display: flex;
+    flex-direction: column;
+    width: 19.5rem;
+    height: 26rem;
+    background-color: #FFFFFF;
+    justify-content: center;
+    align-items: center;
+    /* gap:2rem; */
+    position: relative;
+    margin-top: 4rem;
+
+}
+.whatweDoSection{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    margin: 0rem 2.5rem;
+    gap:1.5rem
+}
+.whatweDoSection div:last-child{
+    color: #FFFFFF;
+    font-size: 1.3rem;
+    font-weight: bold;
+    text-align: center;
+}
+.wwdAllContent{
+    display: flex;
+    flex-direction: column;
+    background-color: #FFFFFF;
+    justify-content: center;
+    align-items: center;
+    gap:1.5rem;
+    position: relative;
+    top: -1rem;
+    /* margin-top: 3rem;    */
+}
+.wwdTitle{
+    text-align: center;
+    background-color: #FFFFFF;
+    color: #354463;
+    padding: 0.75rem 2rem;
+
+}
+.wwdImage{
+    width: 248px;
+    height: 176px;
+    position: relative;
+    top: -3rem;
+
+}
+.wwdText{
+    color:#354463;
+    text-align: center;
+    margin:0rem 1.5rem;
+    opacity: 0.6;
+}
+.wwdBtn{
+    background-color: #C1F7D5;
+    font-weight: bold;
+    padding: 0.75rem 1.5rem;
+    border-radius: 2rem;
+}
+.wwdCardTitle{
+    font-weight: bold;
+    font-size: 1.125rem;
+}
+
+/* section 4 */
+
+.section4{
+    /* background: url(./assets/home/did-you-know-background.png) no-repeat left; */
+    background-image: url("./mobileImages/Did\ you\ know\ background.png");
+    background-size: cover;
+    background-color: #354463;
+    opacity: 1;
+    /* height: 1008px; */
+    padding: 2rem;
+    display: flex;
+    flex-direction: column;
+}
+.takeActionDivBtn{
+
+}
+.sec4Title{ 
+    font-size:2.75rem;
+    color: #FFFFFF;
+    font-family: "Flood std";
+    font-size: 3rem;
+    
+}
+.takeActionDiv{
+    display: flex;
+    flex-direction: column;
+    gap:1rem;
+}
+.takeActionDiv div:last-child{
+    font-size: 1rem;
+    font-weight: bold;
+    padding: 0.75rem;
+    background-color: #C1F7D5;
+    border-radius: 2rem;
+    width: fit-content;
+}
+
+.sec4Cards{
+    display: flex;
+    flex-direction: column;
+    gap:1rem;
+    justify-content: center;
+    align-items: center;
+}
+
+.didUKnow{
+    background-color: #354463;
+    color: #FFFFFF;
+    padding: 0.75rem 1rem;
+    width: fit-content;
+    text-align: center;
+    position: relative;
+    top:2.5rem;
+
+
+}
+.sec4card {
+  width: 100%;
+  padding: 24px;
+  background-color: #ffffff;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 20px;
+}
+
+/* Left Content */
+.dec4CardDiv1 {
+  max-width: 70%;
+}
+
+.statNumber {
+  font-size: 1.375rem;
+  font-weight: 700;
+  margin-bottom: 10px;
+    font-size: 1.375rem;
+    font-weight: bold;
+    color: #354463;
+    margin-bottom: 10px;
+ 
+}
+
+.statText {
+font-size: 0.875rem;
+color: #354463;
+opacity: 0.6;
+  line-height: 1.5;
+}
+
+/* Right Icons */
+.dec4CardDiv2 {
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+}
+
+.iconCircle {
+    width: 2rem;
+    height: 2rem;
+  background-color: #c6f0dc;
+  border-radius: 50%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.iconCircle img {
+    width: 13px;
+    height: 14px;
+}
+
+/* section 5 */
+
+.section5{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    gap: 2rem;
+    margin: 3rem;
+    position: relative;
+}
+.sec5Title{
+    background-color: #354463;
+    padding: 0.75rem;    
+    width: 9rem;
+    color: #FFFFFF;
+    position: absolute;
+    top:-16px;
+    text-align: center;
+}
+.sec5bgImage{
+    background:url(./assets/home/lady-baby.png) no-repeat;
+    width: 19.5rem;
+    height: 19.5rem;
+}
+.sec5SecondDiv{
+    background-color: #354463;
+     width: 19.5rem;
+    height: 19.5rem;
+    color: #FFFFFF;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-around;
+    padding: 1.5rem;
+}
+.sec5SecondDiv div:nth-child(1){
+    font-size: 1.375rem;
+    font-weight: bold;
+    text-align: center;
+}
+.sec5SecondDiv div:nth-child(2){
+    font-size: 0.7rem;
+    text-align: center;
+}
+.sec5MainDiv{
+    display: flex;
+    flex-direction: column;
+    gap:2rem;
+    align-items: center;
+    
+}
+.sec5ReadMore{
+    width: fit-content;
+    font-size: 1.125rem;
+    background-color: #C1F7D5;
+    padding: 0.75rem 2rem;
+    border-radius: 2rem;
+    font-weight: bold;
+}
+
+/* section 6 */
+
+.section6{
+    background-color: #354463;
+    display: flex;
+    flex-direction: column;
+    color: #FFFFFF;
+}
+.section6Title{
+    font-family:"Flood std";
+    font-size: 2.75rem;
+    padding: 4rem 2rem 0rem 2rem;
+    text-align: center;
+    color: #FFFFFF;
+}
+
+.section6ImagePlant{
+    width: 19.5rem;
+    height:19.5rem;
+    background: url(./assets/home/tree-planting.png) no-repeat;
+}
+.section6Cards{
+    display: flex;
+    flex-direction: column;
+    gap:2rem;
+    padding: 2rem;
+}
+.section6Card{
+    display: flex;
+    flex-direction: column;
+    justify-content:center;
+    align-items: center;
+    gap:2rem;
+    text-align: center;
+    padding: 2rem 0rem;
+
+}
+.section6Event{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    gap:2rem;
+    position:relative;
+}
+.section6Event div:nth-child(1){
+    font-size: 1.125rem;
+    background-color: #FFFFFF;
+    color: #354463;
+    width: fit-content;
+    text-align: center;
+    padding: 0.75rem 2.5rem;
+    position:absolute;
+    top:-22.75rem;
+}
+.section6Event div:nth-child(2){
+    font-size: 1.375rem;
+    font-weight: bold;
+}
+.section6Event div:nth-child(3){
+    font-size: 0.875rem;
+    padding: 0rem 1rem;
+}
+.section6Event div:nth-child(4){
+    font-size: 1.125rem;
+    font-weight: bold;
+    padding: 0.5rem 2rem;
+    background-color: #C1F7D5;
+    width: fit-content;
+    color: #354463;
+    border-radius: 2rem;
+}
+
+
+
+.section7{
+    display: flex;
+    /* justify-content: center; */
+    flex-direction: column;
+    background-color: #C1F7D5;
+    padding: 1.8rem;
+    gap:1.5rem;
+}
+.section7Title{
+    font-weight: bold;
+    font-size: 1.375rem;
+}
+.section7 div:nth-child(2){
+    display: flex;
+}
+.sec7email{
+    display: flex;
+    justify-content: space-between;
+}
+.sec7email input:nth-child(1){
+    all: unset;
+    border-radius: 2rem;
+    background-color: #FFFFFF;
+    padding: 0.75rem;
+
+}
+.sec7email div:nth-child(2){ 
+    padding: 0.75rem 1rem;
+    background-color: #354463;
+    color:#C1F7D5;
+    border-radius: 2rem;
+    font-weight: bold;
+}
+.section8Footer{
+    display: grid;
+    gap:2rem;
+    grid-template-columns: 1fr 1fr;
+    grid-template-areas: 
+    "a b"
+    "c d"
+    "c e";
+    padding: 4rem 2rem;
+    color: #354463;
+}
+.section8EndTitle{
+    grid-area: e;
+}
+
+/* .section8Footer div:nth-child(1){
+    font-size: 1.125rem;
+    font-weight: bold;
+} */
+ .section8Addr{
+    display: flex;
+    flex-direction:column;
+    gap: 0.5rem;
+ }
+ .section8Socials{
+    display: flex;
+    flex-direction:column;
+    gap: 0.5rem;
+ }
+ .section8Socials div{
+    text-decoration:underline;
+ }
+ .section8LearnMore div{
+    text-decoration: underline;
+ }
+ 
+ .section8LearnMore{
+    display: flex;
+    flex-direction:column;
+    gap: 0.5rem;
+ }
+.section8Title{
+    font-size: 1.125rem;
+    font-weight: bold;
+}
+.section8EndTitle{
+    font-family: 'Flood std';
+    font-size: 2.75rem;
+    text-align: right;
+}
+
+@media (min-width: 768px) {
+    .navbar-title{
+        text-align: left;
+        font-size: 1.375;
+    }
+    .navbar{
+        margin: 2rem 0rem;
+        display: flex;
+        flex-direction: row;
+        justify-content: space-around;
+        align-items: center;
+        
+    }
+    .navbar-menu {
+        display: flex;
+        flex-direction: row;
+        gap:1.9rem;
+    }
+    .navbar-top{
+        display: flex;
+        flex-direction: column;
+        align-items: flex-start;
+        gap:1rem;
+    }
+    .donate-btn{
+        width: fit-content;
+        margin-bottom:1.8rem;
+        padding: 0.68rem 1rem;
+    }
+
+    /* section1/ */
+    .home-page-1{
+        display: flex;
+        justify-content: center;
+        align-items:center;
+        gap:4rem;
+        background: url("./tabImages/annie-spratt-135307-unsplash.png") no-repeat center center;
+        background-size: cover;
+        background-position: top right;
+        background-color: #354463;
+    }
+    .climateChangeFont{
+        font-size: 2.75rem;
+        width: 11.3rem;
+        align-self: flex-start;
+        margin: 4rem;
+    } 
+    .theIssueDiv{
+        height: 19.3rem;
+        width: 40rem;
+        display: flex;
+        justify-content: center;
+        align-items: flex-start;
+        flex-direction: column;
+        padding: 4rem;
+
+    }
+    .theIssueDiv div:nth-child(2){
+        text-align: left;
+        font-size: 2.25rem;
+        line-height: 3rem;
+    }
+    .theIssueDiv div:nth-child(3){
+        /* font-size: 2.25rem; */
+        width:20rem;
+    }
+
+    /* section2 */
+
+    .gridDivText2{
+        padding: 0rem 2rem;
+        gap:3rem 5rem;
+    }
+    .textIn2 div:nth-child(2){
+        width: 16rem;
+    }
+
+    /* .section3/ */
+    .homePage3{
+        padding: 4rem;
+    }
+    .whatweDoSection{
+        justify-content: center;
+        align-items: flex-start;
+        margin:0rem;
+    }
+    .whatweDoSection div:last-child{
+        color: #FFFFFF;
+        font-size: 2.25rem;
+        font-weight: bold;  
+        text-align: left;
+        margin-top: 0.5rem;
+    }
+    .wwdAllContent{
+        margin: 0rem 2rem 0rem 0rem;
+        align-items: flex-start;
+        position: relative;
+    }
+    .wwdCard{
+        flex-direction: row;
+        width:40rem;
+        height: 17.5rem;
+    }
+    .wwdImage{
+        position: relative;
+        top:-5rem;
+        margin: 2rem;
+        width: 65rem;
+        height: 12rem; 
+    }
+    .wwdCardTitle{
+        font-size: 1.375rem;
+        text-align: left;
+    }
+    .wwdText{
+        text-align: left;
+        margin: 0rem;  
+    }
+    .wwdBtn{
+        position: absolute;
+        left:-10rem;
+        top:7.5rem
+    }
+    /* .section4 */
+    .section4{
+        background-image: url("./tabImages/Did\ you\ know\ background.png");
+        flex-direction: row;
+        justify-content: flex-start;
+        background-color: #354463;
+        background-size: cover;
+
+    }
+    .takeActionDiv{
+        width: 50%;
+        justify-content: flex-start;
+        align-items: center;
+        margin-top: 3rem;
+    }
+    .sec4Title {
+        font-size: 2.75rem;
+        width: 5rem;
+    }
+    .takeActionDivBtn{
+        font-size: 1.125rem;
+        font-weight: bold;
+
+    }
+    .sec4Cards {
+        justify-content: flex-start;
+        margin-left: 10rem;
+        min-width: 60%;
+    }
+    .statNumber {
+        font-size: 2.25rem;
+    }
+    .statText {
+        font-size: 1rem;
+    }
+    .iconCircle img {
+    width: 1rem;
+    }
+    .takeActionDiv div:last-child {
+        padding:0.75rem 1rem;
+    }
+    .didUKnow {
+        left:-100px
+    }
+
+
+
+
+    /* section5 */
+    
+
+    .section5{
+        /* position:unset; */
+    }
+    .sec5Title{
+        /* position:unset; */
+        left: 7rem;
+    }
+    .sec5bgImage{
+        width:  85%;
+        height: 35.5rem;
+    }
+    .sec5SecondDiv{
+        width: 36rem;
+        /* text-align: left; */
+        align-items: flex-start;
+        /* position: relative;
+        top:-6rem;
+        left:4rem;
+        padding: 3rem; */
+    }
+    .sec5SecondDiv div:nth-child(1){
+        text-align: left;
+        font-size:1.375rem;
+    }
+    .sec5SecondDiv div:nth-child(2){
+        font-size: 0.875rem;
+    }
+    .sec5MainDiv{
+        align-items: flex-start;
+        position: relative;
+        top: -6rem;
+        left: 3.5rem;
+        
+    }
+
+    .sec5ReadMore{
+        /* position: absolute;
+        top: 53rem;
+        left: 7rem; */
+    }
+    /* section6 */
+    .section6Title{
+        text-align: left;
+    }
+    .section6Card{
+        flex-direction: row;
+        align-items: flex-start;
+    }
+    .section6Event{
+        position: unset;
+        justify-content: center;
+        align-items: flex-start;
+        text-align: left;
+        max-width: 20rem;
+        gap: 42px;
+    }
+    .section6Event div:nth-child(1){
+        position: unset;
+        font-size: 0.875rem;
+        padding: 0.85rem 4rem;
+    }
+    .section6Event div:nth-child(3) {
+        padding: 0rem;
+        line-height: 1.6;
+    }
+    .section6ImagePlant{
+        width: 18rem;
+        height: 18rem;
+    }
+    .section6Card1{
+        display: flex;
+        flex-direction: row-reverse;
+    }
+    .section6Event div:nth-child(2) {
+        font-size: 1.75rem;
+    }
+    .section6Event div:nth-child(4) {
+        font-size: 1.125rem;
+        padding: 0.85rem 2rem;
+        
+    }
+
+
+    /* section 7 */
+    .section7{
+        padding: 4rem;
+    }
+    .sec7email{
+        margin-top: 1rem;
+    }
+    .sec7email input:nth-child(1){
+        width: 55vw;    
+    }
+    .section7Title{
+        line-height: 1.3;
+        width: 60vw;
+    }
+    .sec7email div:nth-child(2){ 
+        padding: 0.75rem 2.5rem;
+        font-size: 1.125rem;
+    }
+    .section8Footer{
+    display: grid;
+    gap:2rem;
+    grid-template-columns: 1fr 1fr 1fr;
+    grid-template-areas: 
+    "a b c"
+    "a d e";
+    padding: 4rem 2rem;
+    color: #354463;
+}
+.section8Title{
+    grid-area: a;
+}
+.section8EndTitle{
+    grid-area: e;
+}
+}
+
+
+@media (min-width: 1440px) {
+    .navbar-title{
+        font-size: 1.5;
+        padding-left: 5rem;
+        width: 14rem;
+    }
+    .navbar-top{
+        display: flex;
+        flex-direction: row;
+        justify-content: space-between;
+        align-items: baseline;
+        gap:1rem;
+        width: 70rem;
+    }
+    .navbar{
+        margin: 2rem 0rem;
+        display: flex;
+        flex-direction: row;
+    }
+    .navbar-menu {
+        display: flex;
+        flex-direction: row;
+        gap:8rem;
+        margin-top: 1.6rem;
+    }
+     .home-page-1{
+        display: flex;
+        justify-content: center;
+        align-items:center;
+        flex-direction: row-reverse;
+        background: url("./desktopImages/annie-spratt-135307-unsplash.png") no-repeat center center;
+        background-color: #354463;
+        background-size: cover;
+    }
+/* section1 */
+    .climateChangeFont {
+        font-size: 4.5rem;
+        line-height: 1;
+        margin: 5rem 4rem;
+        }
+    .theIssueDiv div:nth-child(2) {
+            font-size: 2.75rem;
+    }
+    .theIssueDiv div:nth-child(3) {
+            font-size: 1rem;
+            width: fit-content;
+            position: relative;
+        top: 1.5rem;
+        opacity: 0.7;
+    }
+    .theIssueDiv {
+        justify-content: center;
+        align-items: flex-start;
+        padding: 4rem;
+        max-width: 34rem;
+        height: 26rem;
+    }
+    /* section2 */
+
+    .gridDivText2{
+        grid-template-columns: repeat(4,1fr);
+        gap:3rem
+    }
+    .homePage2{
+        height:auto;
+        padding:4rem 0rem;
+    }
+    .textIn2 div:nth-child(1){
+        font-size: 1.75rem;
+    }
+
+    /* section 3 */
+    .whatweDoSection{
+        line-height: 1.4;
+        margin: 2rem 0px 100px 100px;
+    }
+    .whatweDoSection div:last-child{
+        font-size: 2.75rem;
+    }
+
+    .allcardsInSection3{
+        display: flex;
+        gap:4rem;
+    }
+    .wwdBtn{
+        position:unset;
+    }
+    .wwdCard{
+        flex-direction: column;
+        width:20rem;
+        height: 33rem;
+    }
+    .wwdCardTitle{
+        font-size:1.75rem;
+    }
+    .wwdImage{
+        position: relative;
+        width: 20rem;
+        height: 14rem;
+        top:-4rem;
+        left: 2rem;
+    }
+    .wwdAllContent{
+        /* margin:1rem; */
+        top: -4rem;
+        gap:1rem;
+        margin:0rem 2rem ;
+    }
+    .wwdText{
+        line-height: 1.5;
+    }
+    .wwdBtn{
+        margin-top: 1.2rem;
+        font-size: 1.125rem;
+        font-weight: bold;
+        padding: 0.75rem 2rem ;
+    }
+
+
+
+    /* section4 */
+    .section4{
+        background-image: url("./desktopImages/Did\ you\ know\ background.png");
+        background-color: #354463;
+        background-size: cover;
+        /* background-position: top left; */
+    }
+        .sec4Cards {
+            width: 100%;
+            margin: 0;
+        }
+        .takeActionDiv{
+            width: 100%;
+            align-items: flex-start;
+            margin-left: 10rem;
+        }
+        .sec4card {
+            max-width: 34rem;
+            padding:2.8rem 3.5rem
+        }
+        .statNumber{
+            font-size: 2.75rem;
+        }
+        .statText{
+            font-size: 1.25rem;
+        }
+        .iconCircle {
+            width: 2.3rem;
+            height: 2.3rem;
+        }
+         .sec4Title{
+            font-size: 4.5rem;
+            width: 22rem;
+         }
+        
+         .takeActionDiv div:last-child {
+            padding: 0.85rem 2rem;
+            font-size: 1.125rem;
+         }
+    
+
+    /* section5 */
+    .section5{
+        flex-direction: row-reverse;
+        align-items: flex-end;
+
+    }
+    .sec5bgImage{
+        width: 40rem;
+    }
+    .sec5Title {
+        left: 45rem;
+    }
+    .sec5MainDiv{
+        left: 7rem;
+        top: 0rem;
+    }
+    .sec5SecondDiv{
+        width: 34rem;
+        height: 21.5rem;
+        padding: 3rem;
+    }
+    .sec5SecondDiv div:nth-child(1) {
+        font-size: 1.75rem;
+    }
+    .sec5ReadMore{
+        margin-top:1rem;
+        padding: 1rem 2.5rem;
+    }
+    
+
+    /* section 6 */
+    .section6Card {
+        gap:6rem;
+    }
+    .section6Event {
+        max-width: 30rem;
+    }
+    .section6Title{
+        font-size: 4.5rem;
+        max-width: 65rem;
+        padding-left: 10rem;
+    }
+    .section6ImagePlant{
+        width: 36rem;
+        height: 36rem;
+    }
+    
+    .section6Event div:nth-child(2) {
+        font-size: 2.75rem;
+    }
+    .section6Event div:nth-child(3) {
+        font-size: 1.25rem;
+    }
+
+    /* section7 */
+    .section7{
+        flex-direction: row;
+        justify-content: space-evenly;
+    }
+
+    .sec7email input:nth-child(1){
+        width: 22vw;    
+    }
+    .section7Title{
+        line-height: 1.1;
+        width: 38vw;
+        font-size: 1.75rem;
+    }
+    .sec7email{
+        gap:2rem;
+    }
+
+
+    /* section8 */
+
+    .section8Footer{
+    display: grid;
+    gap:2rem;
+    grid-template-columns: repeat(5,1fr);
+    grid-template-areas: 
+    "a b c d e";
+    padding: 4rem 2rem;
+    color: #354463;
+}
+
+}
